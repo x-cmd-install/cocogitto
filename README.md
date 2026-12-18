@@ -38,22 +38,22 @@ Total: **19,320** lines of code across **128** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,245 · **Forks**: 93 · **Open issues**: 293 · **Contributors**: 54
+- **Stars**: 1,247 · **Forks**: 93 · **Open issues**: 294 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 225 · **Open PRs**: 19 · **Closed issues**: 229 · **Open issues**: 64 · **Commits**: 642
+- **Releases**: 32 · **Merged PRs**: 225 · **Open PRs**: 19 · **Closed issues**: 229 · **Open issues**: 65 · **Commits**: 642
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 2 | 0 | 3 | 0 |
-| last60d | 2026-10-18 | 0 | 0 | 2 | 0 | 4 | 0 |
-| 90d | 2026-09-18 | 0 | 0 | 3 | 0 | 7 | 0 |
-| last180d | 2026-06-20 | 0 | 0 | 6 | 1 | 9 | 0 |
-| 360d | 2025-12-22 | 1 | 9 | 15 | 5 | 21 | 37 |
-| last720d | 2024-12-27 | 4 | 52 | 16 | 20 | 42 | 134 |
+| 30d | 2026-11-18 | 0 | 0 | 2 | 0 | 4 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 2 | 0 | 5 | 0 |
+| 90d | 2026-09-19 | 0 | 0 | 3 | 0 | 8 | 0 |
+| last180d | 2026-06-21 | 0 | 0 | 6 | 1 | 10 | 0 |
+| 360d | 2025-12-23 | 1 | 9 | 15 | 5 | 22 | 37 |
+| last720d | 2024-12-28 | 4 | 52 | 16 | 20 | 43 | 129 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for cocogitto lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:22:58Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:02:45Z._
