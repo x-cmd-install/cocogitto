@@ -14,14 +14,14 @@ x install cocogitto
 
 ## Code insight
 
-Total: **20,623** lines of code across **129** files in the top 5 languages.
+Total: **20,802** lines of code across **132** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 16,160 | 1,029 | 2,999 | 91 |
+| Rust | 16,325 | 1,048 | 3,045 | 93 |
 | Json | 3,578 | 0 | 0 | 9 |
 | Tera | 362 | 0 | 55 | 13 |
-| Toml | 294 | 21 | 41 | 10 |
+| Toml | 306 | 21 | 42 | 11 |
 | Xml | 141 | 0 | 14 | 6 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **20,623** lines of code across **129** files in the top 5 languages.
 ## Release
 
 - **Latest**: `7.0.0` (2026-03-04)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 1,247 · **Forks**: 94 · **Open issues**: 294 · **Contributors**: 55
+- **Stars**: 1,247 · **Forks**: 95 · **Open issues**: 294 · **Contributors**: 57
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 226 · **Open PRs**: 19 · **Closed issues**: 229 · **Open issues**: 65 · **Commits**: 645
+- **Releases**: 32 · **Merged PRs**: 232 · **Open PRs**: 15 · **Closed issues**: 231 · **Open issues**: 63 · **Commits**: 656
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 1 | 2 | 0 | 4 | 3 |
-| last60d | 2026-10-20 | 0 | 1 | 2 | 0 | 5 | 3 |
-| 90d | 2026-09-20 | 0 | 1 | 3 | 0 | 8 | 3 |
-| last180d | 2026-06-22 | 0 | 1 | 6 | 1 | 9 | 3 |
-| 360d | 2025-12-24 | 1 | 10 | 15 | 5 | 22 | 40 |
-| last720d | 2024-12-29 | 4 | 53 | 16 | 20 | 43 | 132 |
+| 30d | 2026-11-20 | 0 | 5 | 3 | 1 | 3 | 9 |
+| last60d | 2026-10-21 | 0 | 5 | 3 | 1 | 4 | 9 |
+| 90d | 2026-09-21 | 0 | 6 | 3 | 2 | 6 | 9 |
+| last180d | 2026-06-23 | 0 | 6 | 4 | 3 | 7 | 10 |
+| 360d | 2025-12-25 | 1 | 16 | 11 | 7 | 20 | 51 |
+| last720d | 2024-12-30 | 4 | 58 | 12 | 22 | 41 | 143 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for cocogitto lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:05:52Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:34:17Z._
