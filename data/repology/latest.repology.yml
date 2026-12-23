@@ -1,14 +1,30 @@
+- repo: chocolatey
+  binname: cocogitto
+  visiblename: Cocogitto (Portable)
+  version: 7.0.0
+  origversion: null
+  status: newest
+  summary: Cocogitto is a set of cli tools for the conventional commit and semver specifications
+- repo: crates_io
+  srcname: cocogitto
+  visiblename: cocogitto
+  version: 7.0.0
+  origversion: null
+  status: newest
+  summary: |-
+    Cocogitto is a set of cli tools for the conventional commit
+    and semver specifications.
 - repo: alpine_edge
   subrepo: testing
   srcname: cocogitto
   binname: cocogitto
   visiblename: cocogitto
   version: 7.0.0
-  origversion: 7.0.0-r0
+  origversion: 7.0.0-r1
   status: newest
   summary: The Conventional Commits toolbox
   maintainers:
-    - witcher@wiredspace.de
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT
 - repo: alpine_edge
@@ -17,11 +33,11 @@
   binname: cocogitto-bash-completion
   visiblename: cocogitto-bash-completion
   version: 7.0.0
-  origversion: 7.0.0-r0
+  origversion: 7.0.0-r1
   status: newest
   summary: Bash completions for cocogitto
   maintainers:
-    - witcher@wiredspace.de
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT
 - repo: alpine_edge
@@ -30,11 +46,11 @@
   binname: cocogitto-doc
   visiblename: cocogitto-doc
   version: 7.0.0
-  origversion: 7.0.0-r0
+  origversion: 7.0.0-r1
   status: newest
   summary: The Conventional Commits toolbox (documentation)
   maintainers:
-    - witcher@wiredspace.de
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT
 - repo: alpine_edge
@@ -43,11 +59,11 @@
   binname: cocogitto-fish-completion
   visiblename: cocogitto-fish-completion
   version: 7.0.0
-  origversion: 7.0.0-r0
+  origversion: 7.0.0-r1
   status: newest
   summary: Fish completions for cocogitto
   maintainers:
-    - witcher@wiredspace.de
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT
 - repo: alpine_edge
@@ -56,11 +72,11 @@
   binname: cocogitto-zsh-completion
   visiblename: cocogitto-zsh-completion
   version: 7.0.0
-  origversion: 7.0.0-r0
+  origversion: 7.0.0-r1
   status: newest
   summary: Zsh completions for cocogitto
   maintainers:
-    - witcher@wiredspace.de
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT
 - repo: arch
@@ -88,28 +104,12 @@
     - fallst4r@aur
   licenses:
     - MIT
-- repo: chocolatey
-  binname: cocogitto
-  visiblename: Cocogitto (Portable)
-  version: 7.0.0
-  origversion: null
-  status: newest
-  summary: Cocogitto is a set of cli tools for the conventional commit and semver specifications
-- repo: crates_io
-  srcname: cocogitto
-  visiblename: cocogitto
-  version: 7.0.0
-  origversion: null
-  status: newest
-  summary: |-
-    Cocogitto is a set of cli tools for the conventional commit
-    and semver specifications.
 - repo: freebsd
   srcname: devel/cocogitto
   binname: cocogitto
   visiblename: devel/cocogitto
   version: 7.0.0
-  origversion: 7.0.0_5
+  origversion: 7.0.0_6
   status: newest
   summary: Conventional commits toolbox
   maintainers:
@@ -234,7 +234,7 @@
     - gabrielsantosdesouza@disroot.org
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: cocogitto
   visiblename: cocogitto
   version: 7.0.0
@@ -245,15 +245,15 @@
     - gabrielsantosdesouza@disroot.org
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: cocogitto
-  binname: cocogitto
   visiblename: cocogitto
   version: 7.0.0
-  origversion: 7.0.0-3
+  origversion: null
   status: newest
-  summary: Set of CLI tools for the conventional commit and semver specifications
+  summary: Set of cli tools for the conventional commit and semver specifications
+  maintainers:
+    - gabrielsantosdesouza@disroot.org
   licenses:
     - MIT
 - repo: pkgsrc_2026_2
